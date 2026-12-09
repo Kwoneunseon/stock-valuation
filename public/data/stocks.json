@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T21:11:21.581Z",
-  "priceDate": "2026-12-07",
+  "updatedAt": "2026-12-09T23:55:00.195Z",
+  "priceDate": "2026-12-08",
   "rates": {
-    "bbbMinus3y": 10.182,
-    "aaMinus3y": 4.355,
-    "date": "2026-12-08"
+    "bbbMinus3y": 10.14,
+    "aaMinus3y": 4.314,
+    "date": "2026-12-09"
   },
   "stocks": [
     {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1234000,
+      "price": 1270000,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -74,13 +74,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
       "market": "KOSPI",
-      "price": 767000,
+      "price": 770000,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -147,13 +147,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 441500,
+      "price": 474500,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -212,13 +212,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 185500,
+      "price": 187000,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -277,13 +277,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "307950",
       "name": "현대오토에버",
       "market": "KOSPI",
-      "price": 373000,
+      "price": 405500,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -342,13 +342,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "034020",
       "name": "두산에너빌리티",
       "market": "KOSPI",
-      "price": 49550,
+      "price": 49700,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -415,13 +415,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "047040",
       "name": "대우건설",
       "market": "KOSPI",
-      "price": 11540,
+      "price": 11870,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -484,13 +484,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "277810",
       "name": "레인보우로보틱스",
       "market": "KOSDAQ",
-      "price": 517000,
+      "price": 519000,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -545,13 +545,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 959000,
+      "price": 968000,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -610,13 +610,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "357580",
       "name": "아모센스",
       "market": "KOSDAQ",
-      "price": 5700,
+      "price": 5780,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -675,13 +675,13 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     },
     {
       "code": "005380",
       "name": "현대자동차",
       "market": "KOSPI",
-      "price": 268000,
+      "price": 270500,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -748,7 +748,7 @@
         ]
       },
       "error": null,
-      "fetchedAt": "2026-12-08T21:11:21.581Z"
+      "fetchedAt": "2026-12-09T23:55:00.195Z"
     }
   ]
 }
