@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T18:40:01.245Z",
-  "priceDate": "2026-12-18",
+  "updatedAt": "2026-12-22T16:30:26.431Z",
+  "priceDate": null,
   "rates": {
-    "bbbMinus3y": 10.031,
-    "aaMinus3y": 4.212,
-    "date": "2026-12-21"
+    "bbbMinus3y": 9.988,
+    "aaMinus3y": 4.162,
+    "date": "2026-12-22"
   },
   "stocks": [
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1225000,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -73,14 +73,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
-      "market": "KOSPI",
-      "price": 712000,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -146,14 +146,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "006400",
       "name": "삼성SDI",
-      "market": "KOSPI",
-      "price": 470000,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -211,14 +211,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "005930",
       "name": "삼성전자",
-      "market": "KOSPI",
-      "price": 178100,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -276,14 +276,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "307950",
       "name": "현대오토에버",
-      "market": "KOSPI",
-      "price": 416500,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -341,14 +341,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "034020",
       "name": "두산에너빌리티",
-      "market": "KOSPI",
-      "price": 50400,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -414,14 +414,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "047040",
       "name": "대우건설",
-      "market": "KOSPI",
-      "price": 11340,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -483,14 +483,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "277810",
       "name": "레인보우로보틱스",
-      "market": "KOSDAQ",
-      "price": 527000,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -544,14 +544,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "009150",
       "name": "삼성전기",
-      "market": "KOSPI",
-      "price": 977000,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -609,14 +609,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "357580",
       "name": "아모센스",
-      "market": "KOSDAQ",
-      "price": 5580,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -674,14 +674,14 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     },
     {
       "code": "005380",
       "name": "현대자동차",
-      "market": "KOSPI",
-      "price": 272500,
+      "market": "",
+      "price": null,
       "report": {
         "year": 2026,
         "quarter": 3,
@@ -747,8 +747,8 @@
           }
         ]
       },
-      "error": null,
-      "fetchedAt": "2026-12-21T18:40:01.245Z"
+      "error": "현재가 조회 실패 (시세 API 접속 실패: UND_ERR_CONNECT_TIMEOUT)",
+      "fetchedAt": "2026-12-22T16:30:26.431Z"
     }
   ]
 }
